@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/store.js"></script>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Paradise Nursery</a>
+    <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+  </nav>
+
+  <main>
+    <section class="categories">
+      <button data-filter="all">All</button>
+      <button data-filter="low-light">Low Light</button>
+      <button data-filter="succulent">Succulents</button>
+      <button data-filter="pet-friendly">Pet-Friendly</button>
+    </section>
+
+    <section id="product-list" class="product-grid"></section>
+  </main>
+</body>
+</html>

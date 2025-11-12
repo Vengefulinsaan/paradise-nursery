@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <script defer src="js/cart.js"></script>
+</head>
+<body>
+  <header>
+    <a href="index.html">Paradise Nursery</a>
+    Cart (<span id="cart-count">0</span>)
+  </header>
+
+  <main>
+    <table id="cart-table">
+      <thead><tr><th>Plant</th><th>Price</th><th>Qty</th><th>Subtotal</th><th>Actions</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="cart-summary">
+      <p>Total: $<span id="cart-total">0.00</span></p>
+      <button id="checkout-btn">Checkout</button>
+      <button id="continue-btn">Continue Shopping</button>
+    </div>
+  </main>
+
+  <!-- modal -->
+  <div id="modal" class="hidden">
+    <div class="modal-content">
+      <p>Checkout Coming Soon</p>
+      <button id="close-modal">Close</button>
+    </div>
+  </div>
+</body>
+</html>
